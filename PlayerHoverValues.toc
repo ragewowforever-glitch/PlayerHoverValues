@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Player Hover Values
+## Notes: Centered percent on the player health and resource bars; current / max while hovering the player frame.
+## Version: 1.0.0
+## OptionalDeps: BetterBlizzFrames
+
+PlayerHoverValues.lua
