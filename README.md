@@ -1,6 +1,6 @@
 # Player Hover Values
 
-**Centered percent on your health and resource bars, exact numbers when you hover your player frame. For World of Warcraft: Forever.**
+**Centered percent on health and resource bars, current and maximum values when you hover a unit frame. For World of Warcraft: Forever.**
 
 > **New.** The logic is tested offline, but the addon has not been confirmed in the live game yet. Please open an issue
 > if something looks wrong.
@@ -9,12 +9,13 @@ Game version: WoW Forever 1.60.x (Interface 16001).
 
 ## What it shows
 
-| | Normal | Mouse over the player frame |
+| | Normal | Mouse over the frame |
 |---|---|---|
 | **Health** | `75%` | `1,500 / 2,000` |
 | **Resource** (mana, rage, energy) | `45%` | `45 / 100` |
 
-Hovering works anywhere on the player frame, including the portrait and both bars.
+Covers the player, target, focus, pet and default party frames. Only the frame under your mouse switches, and hovering
+works anywhere on it, including the portrait and both bars. Large numbers are shortened on every frame except your own.
 
 ## Install
 
@@ -26,11 +27,10 @@ There is nothing to configure. To turn it off, disable the addon.
 
 ## Compatibility
 
-- Works on its own with the default Blizzard player frame.
+- Works on its own with the default Blizzard unit frames.
 - Written to work alongside BetterBlizzFrames, which is optional.
-- Does not work with addons that replace the player frame entirely.
-- Changes only the player frame. For centered percent on target, focus and pet, type
-  `/console statusTextDisplay PERCENT`, then `/reload`.
+- Does not work with addons that replace the unit frames entirely.
+- Target of target, raid frames, raid-style party frames and nameplates are not changed.
 
 ## More
 
